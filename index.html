@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <h2 class="title">BASKETBALL SCORECARD</h2>
+        <div class="container">
+            <div>
+                <h3 class="title">HOME</h3>
+                <p id="home-score">0</p>
+                <button class="btns" onclick="addOneHome()">+1</button>
+                <button class="btns" onclick="addTwoHome()">+2</button>
+                <button class="btns" onclick="addThreeHome()">+3</button>
+            </div>
+            <div>
+                <h3 class="title">GUEST</h3>
+                <p id="guest-score">0</p>
+                <div>
+                    <button class="btns" onclick="addOneGuest()">+1</button>
+                    <button class="btns" onclick="addTwoGuest()">+2</button>
+                    <button class="btns" onclick="addThreeGuest()">+3</button>
+                </div>
+            </div>
+        </div>
+        <button class="pen-btn" onclick="homePenalty()">Home Penalty</button>
+        <button class="pen-btn" onclick="guestPenalty()">Guest Penalty</button>
+        
+        <button class="new-btn" onclick="newGame()">Start New Game</button>
+        <script src="index.js"></script>
+    </body>
+</html>

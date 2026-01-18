@@ -1,0 +1,79 @@
+body {
+    margin: 10pz;
+    text-align: center;
+}
+
+h2 {
+    color: white;
+    background: linear-gradient(#1B244A,black);
+    padding: 15px;
+    border-radius: 50px;
+    /* width: 500px;
+    margin: 10px auto; */
+}
+
+.container {
+    width: 500px;
+    height: 250px;
+    margin: 10px auto;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    background-color: #1B244A;
+    padding-top: 40px;
+}
+
+#home-score {
+    border: 10px solid black;
+    border-radius: 5px;
+    font-size: 90px;
+    background: #080001;
+    color: #F94F6D;
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+#guest-score {
+    border: 10px solid black;
+    border-radius: 5px;
+    font-size: 90px;
+    background: #080001;
+    color: #F94F6D;
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+.title {
+    font-size: 40px;
+    margin: 0;
+    font-weight: 700;
+}
+
+.btns {
+    background: none;
+    color: #9AABD8;
+    border: solid 2px #9AABD8;
+    border-radius: 5px;
+    font-weight: 400px;
+    font-size: 18px;
+}
+
+.pen-btn {
+    background: black;
+    color: #F94F6D;
+    border: solid 3px #9AABD8;
+    border-radius: 20px;
+    font-weight: 600px;
+    padding: 6px 14px;
+    font-size: 28px;
+}
+
+.new-btn {
+    background: black;
+    color: #F94F;
+    border: solid 3px #9AABD8;
+    border-radius: 20px;
+    font-weight: 600px;
+    padding: 6px 14px;
+    font-size: 28px;
+}
